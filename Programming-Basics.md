@@ -8,7 +8,8 @@ public class HelloWorld
         System.out.println("Hello, World!");
     }
 
-}```
+}
+```
 
 Variables.java
 ```java
@@ -26,4 +27,5 @@ public class Variables
         System.out.println("Hello, " + name + "!");
     }
 
-}```
+}
+```
