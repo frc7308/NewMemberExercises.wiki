@@ -1,5 +1,6 @@
 HelloWorld.java
-`public class HelloWorld
+```js
+public class HelloWorld
 {
 
     public static void main(String[] args)
@@ -7,10 +8,11 @@ HelloWorld.java
         System.out.println("Hello, World!");
     }
 
-}`
+}```
 
 Variables.java
-`import java.util.Scanner;
+```js
+import java.util.Scanner;
 
 public class Variables
 {
@@ -24,4 +26,4 @@ public class Variables
         System.out.println("Hello, " + name + "!");
     }
 
-}`
+}```
