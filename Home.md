@@ -6,7 +6,7 @@ Exercises for new members to learn how to program using Java and WPILib
 ### Programming Basics
 
 1. Hello, World!
-2. Hello, variables
+2. Variables
 3. FizzBuzz
 
 ### WPILib Basics
@@ -22,4 +22,4 @@ Exercises for new members to learn how to program using Java and WPILib
 2. Subsystem attributes
 3. The constructor
 4. get() and set()
-5. Custom functions
+5. Functions
