@@ -1,5 +1,5 @@
 HelloWorld.java
-```js
+```java
 public class HelloWorld
 {
 
@@ -11,7 +11,7 @@ public class HelloWorld
 }```
 
 Variables.java
-```js
+```java
 import java.util.Scanner;
 
 public class Variables
